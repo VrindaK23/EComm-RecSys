@@ -69,7 +69,7 @@ Product text is assembled from `product_name`, `brand`, `category`, and `color`.
 The hybrid function combines normalized SVD predictions and content-similarity scores:
 
 \[
-H = lpha \cdot CF_{norm} + (1-\alpha) \cdot CBF_{norm}
+H = alpha \cdot CF_{norm} + (1-\alpha) \cdot CBF_{norm}
 \]
 
 `alpha` controls the weight assigned to Collaborative Filtering. The function excludes products already seen by the user and the seed product. This is a prototype ranking approach and has not been validated as a production-quality recommender.
